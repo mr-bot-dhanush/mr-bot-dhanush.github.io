@@ -1,0 +1,36 @@
+.header {
+    background-color: #042b50;
+    color: white;
+    padding: 50px;
+
+    h1 {
+
+        font-size: 46px;
+        margin-bottom: 10px;
+    }
+
+    h2 {
+        font-family: Arial, sans-serif;
+        font-size: 24px;
+
+        .skills {
+            font-weight: normal;
+        }
+
+    }
+
+    .contact-info {
+
+        a {
+
+            font-size: 18px;
+            text-decoration: underline;
+            color: white;
+        }
+
+        .separator {
+            margin: 0 10px;
+        }
+
+    }
+}
